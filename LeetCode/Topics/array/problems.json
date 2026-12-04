@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T12:34:32.635Z",
+  "updatedAt": "2026-12-04T12:34:48.068Z",
   "problems": [
     {
       "frontendId": "48",
@@ -124,6 +124,26 @@
           "path": "LeetCode/0347-top-k-frequent-elements/0347-top-k-frequent-elements.py",
           "sha": "5d13e54994e2a411d19554c79a10b14dccb9e2ae",
           "lastSyncedAt": "2026-12-04T12:30:40.570Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "496",
+      "title": "Next Greater Element I",
+      "slug": "next-greater-element-i",
+      "problemName": "0496-next-greater-element-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-i/",
+      "folderPath": "LeetCode/0496-next-greater-element-i/",
+      "readmePath": "LeetCode/0496-next-greater-element-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0496-next-greater-element-i.cpp",
+          "path": "LeetCode/0496-next-greater-element-i/0496-next-greater-element-i.cpp",
+          "sha": "e752366cbcbcb5636db550e7473716e8cd63c096",
+          "lastSyncedAt": "2026-12-04T12:34:48.068Z"
         }
       ]
     },
