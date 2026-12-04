@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-04T12:33:48.780Z",
+  "updatedAt": "2026-12-04T12:34:11.611Z",
   "problems": [
     {
       "frontendId": "62",
@@ -44,6 +44,26 @@
           "path": "LeetCode/0118-pascals-triangle/0118-pascals-triangle.py",
           "sha": "fd7786fa8f2b273b96f02e348b608a4536c1582a",
           "lastSyncedAt": "2026-12-04T12:33:25.633Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "343",
+      "title": "Integer Break",
+      "slug": "integer-break",
+      "problemName": "0343-integer-break",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/integer-break/",
+      "folderPath": "LeetCode/0343-integer-break/",
+      "readmePath": "LeetCode/0343-integer-break/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0343-integer-break.cpp",
+          "path": "LeetCode/0343-integer-break/0343-integer-break.cpp",
+          "sha": "21c452da1fbfa8bbaca0fda4c3e47a4b5d07a582",
+          "lastSyncedAt": "2026-12-04T12:34:11.611Z"
         }
       ]
     }
