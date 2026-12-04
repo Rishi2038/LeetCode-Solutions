@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-04T12:33:48.780Z",
+  "updatedAt": "2026-12-04T12:34:11.611Z",
   "problems": [
     {
       "frontendId": "48",
@@ -44,6 +44,26 @@
           "path": "LeetCode/0062-unique-paths/0062-unique-paths.cpp",
           "sha": "1c192426d330e7a1e9660fb0f16df2ef59f1c0f1",
           "lastSyncedAt": "2026-12-04T12:33:48.780Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "343",
+      "title": "Integer Break",
+      "slug": "integer-break",
+      "problemName": "0343-integer-break",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/integer-break/",
+      "folderPath": "LeetCode/0343-integer-break/",
+      "readmePath": "LeetCode/0343-integer-break/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0343-integer-break.cpp",
+          "path": "LeetCode/0343-integer-break/0343-integer-break.cpp",
+          "sha": "21c452da1fbfa8bbaca0fda4c3e47a4b5d07a582",
+          "lastSyncedAt": "2026-12-04T12:34:11.611Z"
         }
       ]
     },
