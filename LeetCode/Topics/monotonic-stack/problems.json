@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "monotonic-stack",
+    "name": "Monotonic Stack",
+    "tagId": "61054"
+  },
+  "updatedAt": "2026-12-04T12:34:48.068Z",
+  "problems": [
+    {
+      "frontendId": "496",
+      "title": "Next Greater Element I",
+      "slug": "next-greater-element-i",
+      "problemName": "0496-next-greater-element-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-i/",
+      "folderPath": "LeetCode/0496-next-greater-element-i/",
+      "readmePath": "LeetCode/0496-next-greater-element-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0496-next-greater-element-i.cpp",
+          "path": "LeetCode/0496-next-greater-element-i/0496-next-greater-element-i.cpp",
+          "sha": "e752366cbcbcb5636db550e7473716e8cd63c096",
+          "lastSyncedAt": "2026-12-04T12:34:48.068Z"
+        }
+      ]
+    }
+  ]
+}
