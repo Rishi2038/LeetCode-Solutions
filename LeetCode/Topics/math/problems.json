@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-04T12:32:38.473Z",
+  "updatedAt": "2026-12-04T12:32:50.722Z",
   "problems": [
     {
       "frontendId": "48",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0048-rotate-image/0048-rotate-image.cpp",
           "sha": "d382e9f2146a1e27d071a5bd3002b3b80b8229c3",
           "lastSyncedAt": "2026-12-04T12:32:38.473Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3622",
+      "title": "Check Divisibility by Digit Sum and Product",
+      "slug": "check-divisibility-by-digit-sum-and-product",
+      "problemName": "3622-check-divisibility-by-digit-sum-and-product",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-divisibility-by-digit-sum-and-product/",
+      "folderPath": "LeetCode/3622-check-divisibility-by-digit-sum-and-product/",
+      "readmePath": "LeetCode/3622-check-divisibility-by-digit-sum-and-product/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3622-check-divisibility-by-digit-sum-and-product.cpp",
+          "path": "LeetCode/3622-check-divisibility-by-digit-sum-and-product/3622-check-divisibility-by-digit-sum-and-product.cpp",
+          "sha": "b17a880eabfc6591d533edec63e79033c583cd6d",
+          "lastSyncedAt": "2026-12-04T12:32:50.722Z"
         }
       ]
     }
