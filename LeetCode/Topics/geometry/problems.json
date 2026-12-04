@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "geometry",
+    "name": "Geometry",
+    "tagId": "38"
+  },
+  "updatedAt": "2026-12-04T12:34:24.517Z",
+  "problems": [
+    {
+      "frontendId": "593",
+      "title": "Valid Square",
+      "slug": "valid-square",
+      "problemName": "0593-valid-square",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-square/",
+      "folderPath": "LeetCode/0593-valid-square/",
+      "readmePath": "LeetCode/0593-valid-square/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0593-valid-square.cpp",
+          "path": "LeetCode/0593-valid-square/0593-valid-square.cpp",
+          "sha": "0db38268af624709e32dada2665a6142151cdd8f",
+          "lastSyncedAt": "2026-12-04T12:34:24.517Z"
+        }
+      ]
+    }
+  ]
+}
