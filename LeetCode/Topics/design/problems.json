@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "design",
+    "name": "Design",
+    "tagId": "25"
+  },
+  "updatedAt": "2026-12-04T12:32:09.760Z",
+  "problems": [
+    {
+      "frontendId": "284",
+      "title": "Peeking Iterator",
+      "slug": "peeking-iterator",
+      "problemName": "0284-peeking-iterator",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/peeking-iterator/",
+      "folderPath": "LeetCode/0284-peeking-iterator/",
+      "readmePath": "LeetCode/0284-peeking-iterator/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0284-peeking-iterator.cpp",
+          "path": "LeetCode/0284-peeking-iterator/0284-peeking-iterator.cpp",
+          "sha": "1c69f8f34178eef8249e3d685402adf7a09f2b58",
+          "lastSyncedAt": "2026-12-04T12:32:09.760Z"
+        }
+      ]
+    }
+  ]
+}
