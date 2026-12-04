@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "prefix-sum",
+    "name": "Prefix Sum",
+    "tagId": "61068"
+  },
+  "updatedAt": "2026-12-04T12:31:45.642Z",
+  "problems": [
+    {
+      "frontendId": "3903",
+      "title": "Smallest Stable Index I",
+      "slug": "smallest-stable-index-i",
+      "problemName": "3903-smallest-stable-index-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-stable-index-i/",
+      "folderPath": "LeetCode/3903-smallest-stable-index-i/",
+      "readmePath": "LeetCode/3903-smallest-stable-index-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3903-smallest-stable-index-i.cpp",
+          "path": "LeetCode/3903-smallest-stable-index-i/3903-smallest-stable-index-i.cpp",
+          "sha": "621eb41f3ccb6adda8e3a4c8da2628f30f35c77b",
+          "lastSyncedAt": "2026-12-04T12:31:45.642Z"
+        }
+      ]
+    }
+  ]
+}
