@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-04T12:31:29.312Z",
+  "updatedAt": "2026-12-04T12:31:38.422Z",
   "problems": [
     {
       "frontendId": "205",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0205-isomorphic-strings/0205-isomorphic-strings.py",
           "sha": "b60f78556c9a3ae58ddfccd11c0eeed17376c869",
           "lastSyncedAt": "2026-12-04T12:31:29.312Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "345",
+      "title": "Reverse Vowels of a String",
+      "slug": "reverse-vowels-of-a-string",
+      "problemName": "0345-reverse-vowels-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-vowels-of-a-string/",
+      "folderPath": "LeetCode/0345-reverse-vowels-of-a-string/",
+      "readmePath": "LeetCode/0345-reverse-vowels-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0345-reverse-vowels-of-a-string.cpp",
+          "path": "LeetCode/0345-reverse-vowels-of-a-string/0345-reverse-vowels-of-a-string.cpp",
+          "sha": "15b0faf96b5b7427d813848542322c18141f8a14",
+          "lastSyncedAt": "2026-12-04T12:31:38.422Z"
         }
       ]
     },
