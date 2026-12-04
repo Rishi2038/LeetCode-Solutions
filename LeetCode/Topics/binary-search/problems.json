@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-04T12:33:05.784Z",
+  "updatedAt": "2026-12-04T12:35:01.377Z",
   "problems": [
     {
       "frontendId": "278",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0278-first-bad-version/0278-first-bad-version.cpp",
           "sha": "c92d01d763f60466f96d9d498264425da80d567f",
           "lastSyncedAt": "2026-12-04T12:33:05.784Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "350",
+      "title": "Intersection of Two Arrays II",
+      "slug": "intersection-of-two-arrays-ii",
+      "problemName": "0350-intersection-of-two-arrays-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays-ii/",
+      "folderPath": "LeetCode/0350-intersection-of-two-arrays-ii/",
+      "readmePath": "LeetCode/0350-intersection-of-two-arrays-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0350-intersection-of-two-arrays-ii.cpp",
+          "path": "LeetCode/0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.cpp",
+          "sha": "bb9d4df8f043756e65da79af1fcc64f65b1d995c",
+          "lastSyncedAt": "2026-12-04T12:35:01.377Z"
         }
       ]
     }
