@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "stack",
+    "name": "Stack",
+    "tagId": "15"
+  },
+  "updatedAt": "2026-12-04T12:32:56.268Z",
+  "problems": [
+    {
+      "frontendId": "155",
+      "title": "Min Stack",
+      "slug": "min-stack",
+      "problemName": "0155-min-stack",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/min-stack/",
+      "folderPath": "LeetCode/0155-min-stack/",
+      "readmePath": "LeetCode/0155-min-stack/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0155-min-stack.cpp",
+          "path": "LeetCode/0155-min-stack/0155-min-stack.cpp",
+          "sha": "929e34835ec5c1a0fbbac2d736af77c838e58671",
+          "lastSyncedAt": "2026-12-04T12:32:56.268Z"
+        }
+      ]
+    }
+  ]
+}
