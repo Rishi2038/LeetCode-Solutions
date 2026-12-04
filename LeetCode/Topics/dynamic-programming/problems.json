@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-04T12:34:11.611Z",
+  "updatedAt": "2026-12-04T12:35:27.184Z",
   "problems": [
     {
       "frontendId": "62",
@@ -64,6 +64,26 @@
           "path": "LeetCode/0343-integer-break/0343-integer-break.cpp",
           "sha": "21c452da1fbfa8bbaca0fda4c3e47a4b5d07a582",
           "lastSyncedAt": "2026-12-04T12:34:11.611Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "877",
+      "title": "Stone Game",
+      "slug": "stone-game",
+      "problemName": "0877-stone-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game/",
+      "folderPath": "LeetCode/0877-stone-game/",
+      "readmePath": "LeetCode/0877-stone-game/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0877-stone-game.cpp",
+          "path": "LeetCode/0877-stone-game/0877-stone-game.cpp",
+          "sha": "d6af230485be9c834fdde3a448d97c74933b53fc",
+          "lastSyncedAt": "2026-12-04T12:35:27.184Z"
         }
       ]
     }
