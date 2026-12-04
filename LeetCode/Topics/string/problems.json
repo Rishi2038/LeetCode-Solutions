@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-04T12:30:07.186Z",
+  "updatedAt": "2026-12-04T12:30:17.175Z",
   "problems": [
+    {
+      "frontendId": "806",
+      "title": "Number of Lines To Write String",
+      "slug": "number-of-lines-to-write-string",
+      "problemName": "0806-number-of-lines-to-write-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-lines-to-write-string/",
+      "folderPath": "LeetCode/0806-number-of-lines-to-write-string/",
+      "readmePath": "LeetCode/0806-number-of-lines-to-write-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0806-number-of-lines-to-write-string.cpp",
+          "path": "LeetCode/0806-number-of-lines-to-write-string/0806-number-of-lines-to-write-string.cpp",
+          "sha": "cc815fbfb4830e8a757d29f214787b90270ea194",
+          "lastSyncedAt": "2026-12-04T12:30:17.175Z"
+        }
+      ]
+    },
     {
       "frontendId": "3884",
       "title": "First Matching Character From Both Ends",
