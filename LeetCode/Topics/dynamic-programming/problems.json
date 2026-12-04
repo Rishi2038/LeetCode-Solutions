@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-04T12:33:25.633Z",
+  "updatedAt": "2026-12-04T12:33:48.780Z",
   "problems": [
+    {
+      "frontendId": "62",
+      "title": "Unique Paths",
+      "slug": "unique-paths",
+      "problemName": "0062-unique-paths",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-paths/",
+      "folderPath": "LeetCode/0062-unique-paths/",
+      "readmePath": "LeetCode/0062-unique-paths/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0062-unique-paths.cpp",
+          "path": "LeetCode/0062-unique-paths/0062-unique-paths.cpp",
+          "sha": "1c192426d330e7a1e9660fb0f16df2ef59f1c0f1",
+          "lastSyncedAt": "2026-12-04T12:33:48.780Z"
+        }
+      ]
+    },
     {
       "frontendId": "118",
       "title": "Pascal's Triangle",
