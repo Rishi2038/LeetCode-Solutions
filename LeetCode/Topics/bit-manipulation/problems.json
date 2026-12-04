@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "bit-manipulation",
+    "name": "Bit Manipulation",
+    "tagId": "19"
+  },
+  "updatedAt": "2026-12-04T12:32:02.796Z",
+  "problems": [
+    {
+      "frontendId": "201",
+      "title": "Bitwise AND of Numbers Range",
+      "slug": "bitwise-and-of-numbers-range",
+      "problemName": "0201-bitwise-and-of-numbers-range",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bitwise-and-of-numbers-range/",
+      "folderPath": "LeetCode/0201-bitwise-and-of-numbers-range/",
+      "readmePath": "LeetCode/0201-bitwise-and-of-numbers-range/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0201-bitwise-and-of-numbers-range.cpp",
+          "path": "LeetCode/0201-bitwise-and-of-numbers-range/0201-bitwise-and-of-numbers-range.cpp",
+          "sha": "bb6845ea7b1f8381be28c8cb18ba5c0e3e314f45",
+          "lastSyncedAt": "2026-12-04T12:32:02.796Z"
+        }
+      ]
+    }
+  ]
+}
