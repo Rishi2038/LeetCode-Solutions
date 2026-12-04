@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T12:32:09.760Z",
+  "updatedAt": "2026-12-04T12:32:38.473Z",
   "problems": [
+    {
+      "frontendId": "48",
+      "title": "Rotate Image",
+      "slug": "rotate-image",
+      "problemName": "0048-rotate-image",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-image/",
+      "folderPath": "LeetCode/0048-rotate-image/",
+      "readmePath": "LeetCode/0048-rotate-image/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0048-rotate-image.cpp",
+          "path": "LeetCode/0048-rotate-image/0048-rotate-image.cpp",
+          "sha": "d382e9f2146a1e27d071a5bd3002b3b80b8229c3",
+          "lastSyncedAt": "2026-12-04T12:32:38.473Z"
+        }
+      ]
+    },
     {
       "frontendId": "108",
       "title": "Convert Sorted Array to Binary Search Tree",
