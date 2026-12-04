@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T12:35:27.184Z",
+  "updatedAt": "2026-12-04T12:35:58.926Z",
   "problems": [
     {
       "frontendId": "48",
@@ -224,6 +224,26 @@
           "path": "LeetCode/1002-find-common-characters/1002-find-common-characters.cpp",
           "sha": "5a43c42d02db33570183a847fa21e05412058744",
           "lastSyncedAt": "2026-12-04T12:34:01.164Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1437",
+      "title": "Check If All 1's Are at Least Length K Places Away",
+      "slug": "check-if-all-1s-are-at-least-length-k-places-away",
+      "problemName": "1437-check-if-all-1s-are-at-least-length-k-places-away",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-all-1s-are-at-least-length-k-places-away/",
+      "folderPath": "LeetCode/1437-check-if-all-1s-are-at-least-length-k-places-away/",
+      "readmePath": "LeetCode/1437-check-if-all-1s-are-at-least-length-k-places-away/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1437-check-if-all-1s-are-at-least-length-k-places-away.cpp",
+          "path": "LeetCode/1437-check-if-all-1s-are-at-least-length-k-places-away/1437-check-if-all-1s-are-at-least-length-k-places-away.cpp",
+          "sha": "a460ee77f4c0eb7e397c08477c34b2314cf6e709",
+          "lastSyncedAt": "2026-12-04T12:35:58.926Z"
         }
       ]
     },
