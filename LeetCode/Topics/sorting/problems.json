@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-04T12:35:01.377Z",
+  "updatedAt": "2026-12-04T12:35:16.582Z",
   "problems": [
     {
       "frontendId": "347",
@@ -44,6 +44,26 @@
           "path": "LeetCode/0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.cpp",
           "sha": "bb9d4df8f043756e65da79af1fcc64f65b1d995c",
           "lastSyncedAt": "2026-12-04T12:35:01.377Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3731",
+      "title": "Find Missing Elements",
+      "slug": "find-missing-elements",
+      "problemName": "3731-find-missing-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-missing-elements/",
+      "folderPath": "LeetCode/3731-find-missing-elements/",
+      "readmePath": "LeetCode/3731-find-missing-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3731-find-missing-elements.cpp",
+          "path": "LeetCode/3731-find-missing-elements/3731-find-missing-elements.cpp",
+          "sha": "284ca06657c0042fd079ef573b0d3c9772cd5159",
+          "lastSyncedAt": "2026-12-04T12:35:16.582Z"
         }
       ]
     }
