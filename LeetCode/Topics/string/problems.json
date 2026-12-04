@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-04T12:31:38.422Z",
+  "updatedAt": "2026-12-04T12:33:34.823Z",
   "problems": [
     {
       "frontendId": "205",
@@ -104,6 +104,26 @@
           "path": "LeetCode/0917-reverse-only-letters/0917-reverse-only-letters.cpp",
           "sha": "ed39749cfb6dd337dfe220cee4886b109c959844",
           "lastSyncedAt": "2026-12-04T12:30:27.159Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1545",
+      "title": "Find Kth Bit in Nth Binary String",
+      "slug": "find-kth-bit-in-nth-binary-string",
+      "problemName": "1545-find-kth-bit-in-nth-binary-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-kth-bit-in-nth-binary-string/",
+      "folderPath": "LeetCode/1545-find-kth-bit-in-nth-binary-string/",
+      "readmePath": "LeetCode/1545-find-kth-bit-in-nth-binary-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1545-find-kth-bit-in-nth-binary-string.cpp",
+          "path": "LeetCode/1545-find-kth-bit-in-nth-binary-string/1545-find-kth-bit-in-nth-binary-string.cpp",
+          "sha": "e87fdd367f9b238bfae7d613923ec04bff12cf89",
+          "lastSyncedAt": "2026-12-04T12:33:34.823Z"
         }
       ]
     },
