@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T12:34:01.164Z",
+  "updatedAt": "2026-12-04T12:34:32.635Z",
   "problems": [
     {
       "frontendId": "48",
@@ -64,6 +64,26 @@
           "path": "LeetCode/0118-pascals-triangle/0118-pascals-triangle.py",
           "sha": "fd7786fa8f2b273b96f02e348b608a4536c1582a",
           "lastSyncedAt": "2026-12-04T12:33:25.633Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "228",
+      "title": "Summary Ranges",
+      "slug": "summary-ranges",
+      "problemName": "0228-summary-ranges",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/summary-ranges/",
+      "folderPath": "LeetCode/0228-summary-ranges/",
+      "readmePath": "LeetCode/0228-summary-ranges/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0228-summary-ranges.cpp",
+          "path": "LeetCode/0228-summary-ranges/0228-summary-ranges.cpp",
+          "sha": "3bd9ee926c6f1e93c5204ae120f8b25c600dae6f",
+          "lastSyncedAt": "2026-12-04T12:34:32.635Z"
         }
       ]
     },
