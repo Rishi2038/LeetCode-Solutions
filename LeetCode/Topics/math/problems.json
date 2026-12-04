@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-04T12:34:11.611Z",
+  "updatedAt": "2026-12-04T12:34:19.060Z",
   "problems": [
     {
       "frontendId": "48",
@@ -64,6 +64,26 @@
           "path": "LeetCode/0343-integer-break/0343-integer-break.cpp",
           "sha": "21c452da1fbfa8bbaca0fda4c3e47a4b5d07a582",
           "lastSyncedAt": "2026-12-04T12:34:11.611Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1017",
+      "title": "Convert to Base -2",
+      "slug": "convert-to-base-2",
+      "problemName": "1017-convert-to-base-2",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/convert-to-base-2/",
+      "folderPath": "LeetCode/1017-convert-to-base-2/",
+      "readmePath": "LeetCode/1017-convert-to-base-2/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1017-convert-to-base-2.cpp",
+          "path": "LeetCode/1017-convert-to-base-2/1017-convert-to-base-2.cpp",
+          "sha": "6fa2f6b02054c05180b915c6d237568b07a7be2b",
+          "lastSyncedAt": "2026-12-04T12:34:19.060Z"
         }
       ]
     },
