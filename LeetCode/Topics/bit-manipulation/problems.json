@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-04T12:32:02.796Z",
+  "updatedAt": "2026-12-04T12:33:16.933Z",
   "problems": [
     {
       "frontendId": "201",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0201-bitwise-and-of-numbers-range/0201-bitwise-and-of-numbers-range.cpp",
           "sha": "bb6845ea7b1f8381be28c8cb18ba5c0e3e314f45",
           "lastSyncedAt": "2026-12-04T12:32:02.796Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3702",
+      "title": "Longest Subsequence With Non-Zero Bitwise XOR",
+      "slug": "longest-subsequence-with-non-zero-bitwise-xor",
+      "problemName": "3702-longest-subsequence-with-non-zero-bitwise-xor",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor/",
+      "folderPath": "LeetCode/3702-longest-subsequence-with-non-zero-bitwise-xor/",
+      "readmePath": "LeetCode/3702-longest-subsequence-with-non-zero-bitwise-xor/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3702-longest-subsequence-with-non-zero-bitwise-xor.cpp",
+          "path": "LeetCode/3702-longest-subsequence-with-non-zero-bitwise-xor/3702-longest-subsequence-with-non-zero-bitwise-xor.cpp",
+          "sha": "bf13c085526ffee924536a055db350315d374baa",
+          "lastSyncedAt": "2026-12-04T12:33:16.933Z"
         }
       ]
     }
