@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "minimax-algorithm",
+    "name": "Minimax",
+    "tagId": "35"
+  },
+  "updatedAt": "2026-12-04T12:35:27.184Z",
+  "problems": [
+    {
+      "frontendId": "877",
+      "title": "Stone Game",
+      "slug": "stone-game",
+      "problemName": "0877-stone-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game/",
+      "folderPath": "LeetCode/0877-stone-game/",
+      "readmePath": "LeetCode/0877-stone-game/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0877-stone-game.cpp",
+          "path": "LeetCode/0877-stone-game/0877-stone-game.cpp",
+          "sha": "d6af230485be9c834fdde3a448d97c74933b53fc",
+          "lastSyncedAt": "2026-12-04T12:35:27.184Z"
+        }
+      ]
+    }
+  ]
+}
