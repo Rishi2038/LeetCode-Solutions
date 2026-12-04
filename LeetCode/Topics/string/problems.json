@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-04T12:34:01.164Z",
+  "updatedAt": "2026-12-04T12:35:52.376Z",
   "problems": [
     {
       "frontendId": "205",
@@ -144,6 +144,26 @@
           "path": "LeetCode/1545-find-kth-bit-in-nth-binary-string/1545-find-kth-bit-in-nth-binary-string.cpp",
           "sha": "e87fdd367f9b238bfae7d613923ec04bff12cf89",
           "lastSyncedAt": "2026-12-04T12:33:34.823Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1576",
+      "title": "Replace All ?'s to Avoid Consecutive Repeating Characters",
+      "slug": "replace-all-s-to-avoid-consecutive-repeating-characters",
+      "problemName": "1576-replace-all-s-to-avoid-consecutive-repeating-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-all-s-to-avoid-consecutive-repeating-characters/",
+      "folderPath": "LeetCode/1576-replace-all-s-to-avoid-consecutive-repeating-characters/",
+      "readmePath": "LeetCode/1576-replace-all-s-to-avoid-consecutive-repeating-characters/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1576-replace-all-s-to-avoid-consecutive-repeating-characters.cpp",
+          "path": "LeetCode/1576-replace-all-s-to-avoid-consecutive-repeating-characters/1576-replace-all-s-to-avoid-consecutive-repeating-characters.cpp",
+          "sha": "4c97dc2d70da745816cdcf9bcdd36d6f8f08a4f0",
+          "lastSyncedAt": "2026-12-04T12:35:52.376Z"
         }
       ]
     },
