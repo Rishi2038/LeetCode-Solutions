@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-04T12:30:27.159Z",
+  "updatedAt": "2026-12-04T12:30:34.647Z",
   "problems": [
+    {
+      "frontendId": "434",
+      "title": "Number of Segments in a String",
+      "slug": "number-of-segments-in-a-string",
+      "problemName": "0434-number-of-segments-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-segments-in-a-string/",
+      "folderPath": "LeetCode/0434-number-of-segments-in-a-string/",
+      "readmePath": "LeetCode/0434-number-of-segments-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0434-number-of-segments-in-a-string.cpp",
+          "path": "LeetCode/0434-number-of-segments-in-a-string/0434-number-of-segments-in-a-string.cpp",
+          "sha": "61bf1f0477ea79b3ba320d672a9a9b2fcae5d2e7",
+          "lastSyncedAt": "2026-12-04T12:30:34.647Z"
+        }
+      ]
+    },
     {
       "frontendId": "806",
       "title": "Number of Lines To Write String",
