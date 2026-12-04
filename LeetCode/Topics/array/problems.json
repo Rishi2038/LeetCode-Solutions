@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T12:33:25.633Z",
+  "updatedAt": "2026-12-04T12:34:01.164Z",
   "problems": [
     {
       "frontendId": "48",
@@ -124,6 +124,26 @@
           "path": "LeetCode/0806-number-of-lines-to-write-string/0806-number-of-lines-to-write-string.cpp",
           "sha": "cc815fbfb4830e8a757d29f214787b90270ea194",
           "lastSyncedAt": "2026-12-04T12:30:17.175Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1002",
+      "title": "Find Common Characters",
+      "slug": "find-common-characters",
+      "problemName": "1002-find-common-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-common-characters/",
+      "folderPath": "LeetCode/1002-find-common-characters/",
+      "readmePath": "LeetCode/1002-find-common-characters/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1002-find-common-characters.cpp",
+          "path": "LeetCode/1002-find-common-characters/1002-find-common-characters.cpp",
+          "sha": "5a43c42d02db33570183a847fa21e05412058744",
+          "lastSyncedAt": "2026-12-04T12:34:01.164Z"
         }
       ]
     },
