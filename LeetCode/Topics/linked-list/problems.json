@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "linked-list",
+    "name": "Linked List",
+    "tagId": "7"
+  },
+  "updatedAt": "2026-12-04T12:36:04.561Z",
+  "problems": [
+    {
+      "frontendId": "61",
+      "title": "Rotate List",
+      "slug": "rotate-list",
+      "problemName": "0061-rotate-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-list/",
+      "folderPath": "LeetCode/0061-rotate-list/",
+      "readmePath": "LeetCode/0061-rotate-list/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0061-rotate-list.cpp",
+          "path": "LeetCode/0061-rotate-list/0061-rotate-list.cpp",
+          "sha": "dacadb4c54a157e8b3343a88b75df49bce6585f0",
+          "lastSyncedAt": "2026-12-04T12:36:04.561Z"
+        }
+      ]
+    }
+  ]
+}
