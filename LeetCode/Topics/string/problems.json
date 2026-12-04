@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-04T12:30:34.647Z",
+  "updatedAt": "2026-12-04T12:31:29.312Z",
   "problems": [
+    {
+      "frontendId": "205",
+      "title": "Isomorphic Strings",
+      "slug": "isomorphic-strings",
+      "problemName": "0205-isomorphic-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/isomorphic-strings/",
+      "folderPath": "LeetCode/0205-isomorphic-strings/",
+      "readmePath": "LeetCode/0205-isomorphic-strings/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0205-isomorphic-strings.py",
+          "path": "LeetCode/0205-isomorphic-strings/0205-isomorphic-strings.py",
+          "sha": "b60f78556c9a3ae58ddfccd11c0eeed17376c869",
+          "lastSyncedAt": "2026-12-04T12:31:29.312Z"
+        }
+      ]
+    },
     {
       "frontendId": "434",
       "title": "Number of Segments in a String",
