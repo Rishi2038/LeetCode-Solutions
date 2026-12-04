@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T12:31:45.642Z",
+  "updatedAt": "2026-12-04T12:31:54.805Z",
   "problems": [
     {
       "frontendId": "108",
@@ -64,6 +64,26 @@
           "path": "LeetCode/0806-number-of-lines-to-write-string/0806-number-of-lines-to-write-string.cpp",
           "sha": "cc815fbfb4830e8a757d29f214787b90270ea194",
           "lastSyncedAt": "2026-12-04T12:30:17.175Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2091",
+      "title": "Removing Minimum and Maximum From Array",
+      "slug": "removing-minimum-and-maximum-from-array",
+      "problemName": "2091-removing-minimum-and-maximum-from-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/removing-minimum-and-maximum-from-array/",
+      "folderPath": "LeetCode/2091-removing-minimum-and-maximum-from-array/",
+      "readmePath": "LeetCode/2091-removing-minimum-and-maximum-from-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2091-removing-minimum-and-maximum-from-array.cpp",
+          "path": "LeetCode/2091-removing-minimum-and-maximum-from-array/2091-removing-minimum-and-maximum-from-array.cpp",
+          "sha": "1f8d5c11291dba6e29c3963942e6c51efe3daf65",
+          "lastSyncedAt": "2026-12-04T12:31:54.805Z"
         }
       ]
     },
