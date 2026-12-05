@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-04T12:32:56.268Z",
+  "updatedAt": "2026-12-05T07:36:08.999Z",
   "problems": [
     {
       "frontendId": "155",
@@ -43,7 +43,7 @@
           "filename": "0284-peeking-iterator.cpp",
           "path": "LeetCode/0284-peeking-iterator/0284-peeking-iterator.cpp",
           "sha": "1c69f8f34178eef8249e3d685402adf7a09f2b58",
-          "lastSyncedAt": "2026-12-04T12:32:09.760Z"
+          "lastSyncedAt": "2026-12-05T07:36:08.999Z"
         }
       ]
     }
