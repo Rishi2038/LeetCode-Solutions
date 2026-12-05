@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-05T07:35:52.178Z",
+  "updatedAt": "2026-12-05T07:35:58.655Z",
   "problems": [
     {
       "frontendId": "48",
@@ -263,7 +263,7 @@
           "filename": "2091-removing-minimum-and-maximum-from-array.cpp",
           "path": "LeetCode/2091-removing-minimum-and-maximum-from-array/2091-removing-minimum-and-maximum-from-array.cpp",
           "sha": "1f8d5c11291dba6e29c3963942e6c51efe3daf65",
-          "lastSyncedAt": "2026-12-04T12:31:54.805Z"
+          "lastSyncedAt": "2026-12-05T07:35:58.655Z"
         }
       ]
     },
