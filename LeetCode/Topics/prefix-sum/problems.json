@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-04T12:31:45.642Z",
+  "updatedAt": "2026-12-05T07:35:52.178Z",
   "problems": [
     {
       "frontendId": "3903",
@@ -23,7 +23,7 @@
           "filename": "3903-smallest-stable-index-i.cpp",
           "path": "LeetCode/3903-smallest-stable-index-i/3903-smallest-stable-index-i.cpp",
           "sha": "621eb41f3ccb6adda8e3a4c8da2628f30f35c77b",
-          "lastSyncedAt": "2026-12-04T12:31:45.642Z"
+          "lastSyncedAt": "2026-12-05T07:35:52.178Z"
         }
       ]
     }
