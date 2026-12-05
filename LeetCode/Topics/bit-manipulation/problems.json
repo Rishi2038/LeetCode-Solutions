@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-04T12:33:16.933Z",
+  "updatedAt": "2026-12-05T07:36:04.834Z",
   "problems": [
     {
       "frontendId": "201",
@@ -23,7 +23,7 @@
           "filename": "0201-bitwise-and-of-numbers-range.cpp",
           "path": "LeetCode/0201-bitwise-and-of-numbers-range/0201-bitwise-and-of-numbers-range.cpp",
           "sha": "bb6845ea7b1f8381be28c8cb18ba5c0e3e314f45",
-          "lastSyncedAt": "2026-12-04T12:32:02.796Z"
+          "lastSyncedAt": "2026-12-05T07:36:04.834Z"
         }
       ]
     },
