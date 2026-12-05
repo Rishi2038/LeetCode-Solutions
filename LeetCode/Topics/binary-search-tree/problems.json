@@ -5,7 +5,7 @@
     "name": "Binary Search Tree",
     "tagId": "30"
   },
-  "updatedAt": "2026-12-04T12:31:10.779Z",
+  "updatedAt": "2026-12-05T07:35:30.775Z",
   "problems": [
     {
       "frontendId": "108",
@@ -23,7 +23,7 @@
           "filename": "0108-convert-sorted-array-to-binary-search-tree.cpp",
           "path": "LeetCode/0108-convert-sorted-array-to-binary-search-tree/0108-convert-sorted-array-to-binary-search-tree.cpp",
           "sha": "991612266c775a9874923e8e03c445045479c086",
-          "lastSyncedAt": "2026-12-04T12:31:10.779Z"
+          "lastSyncedAt": "2026-12-05T07:35:30.775Z"
         }
       ]
     }
