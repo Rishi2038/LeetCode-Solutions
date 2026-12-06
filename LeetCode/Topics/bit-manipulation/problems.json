@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-05T07:36:04.834Z",
+  "updatedAt": "2026-12-06T06:13:07.927Z",
   "problems": [
     {
       "frontendId": "201",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0201-bitwise-and-of-numbers-range/0201-bitwise-and-of-numbers-range.cpp",
           "sha": "bb6845ea7b1f8381be28c8cb18ba5c0e3e314f45",
           "lastSyncedAt": "2026-12-05T07:36:04.834Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "476",
+      "title": "Number Complement",
+      "slug": "number-complement",
+      "problemName": "0476-number-complement",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-complement/",
+      "folderPath": "LeetCode/0476-number-complement/",
+      "readmePath": "LeetCode/0476-number-complement/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0476-number-complement.cpp",
+          "path": "LeetCode/0476-number-complement/0476-number-complement.cpp",
+          "sha": "2f4cff46282052f477881655b78ffd60bfc50173",
+          "lastSyncedAt": "2026-12-06T06:13:07.927Z"
         }
       ]
     },
