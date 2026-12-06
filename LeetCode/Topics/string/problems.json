@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T06:13:56.017Z",
+  "updatedAt": "2026-12-06T06:14:02.404Z",
   "problems": [
     {
       "frontendId": "205",
@@ -203,7 +203,7 @@
           "filename": "3884-first-matching-character-from-both-ends.cpp",
           "path": "LeetCode/3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.cpp",
           "sha": "315c82a9976c91ceadf4d2704f6c69beac53ad3a",
-          "lastSyncedAt": "2026-12-05T07:34:52.305Z"
+          "lastSyncedAt": "2026-12-06T06:14:02.404Z"
         }
       ]
     }
