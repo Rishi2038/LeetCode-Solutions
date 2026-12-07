@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-06T06:13:53.935Z",
+  "updatedAt": "2026-12-07T13:45:43.917Z",
   "problems": [
     {
       "frontendId": "201",
@@ -43,7 +43,7 @@
           "filename": "0476-number-complement.cpp",
           "path": "LeetCode/0476-number-complement/0476-number-complement.cpp",
           "sha": "2f4cff46282052f477881655b78ffd60bfc50173",
-          "lastSyncedAt": "2026-12-06T06:13:53.935Z"
+          "lastSyncedAt": "2026-12-07T13:45:43.917Z"
         }
       ]
     },
