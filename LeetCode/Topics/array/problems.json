@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-05T07:36:08.999Z",
+  "updatedAt": "2026-12-07T13:46:01.546Z",
   "problems": [
     {
       "frontendId": "48",
@@ -183,7 +183,7 @@
           "filename": "0806-number-of-lines-to-write-string.cpp",
           "path": "LeetCode/0806-number-of-lines-to-write-string/0806-number-of-lines-to-write-string.cpp",
           "sha": "cc815fbfb4830e8a757d29f214787b90270ea194",
-          "lastSyncedAt": "2026-12-05T07:34:58.858Z"
+          "lastSyncedAt": "2026-12-07T13:46:01.546Z"
         }
       ]
     },
