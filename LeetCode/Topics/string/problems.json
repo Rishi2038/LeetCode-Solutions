@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-07T13:46:12.374Z",
+  "updatedAt": "2026-12-08T16:41:12.164Z",
   "problems": [
     {
       "frontendId": "205",
@@ -183,7 +183,7 @@
           "filename": "3561-resulting-string-after-adjacent-removals.cpp",
           "path": "LeetCode/3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.cpp",
           "sha": "918194033b045bfd237a310fb42809369ef874d6",
-          "lastSyncedAt": "2026-12-07T13:45:47.657Z"
+          "lastSyncedAt": "2026-12-08T16:41:12.164Z"
         }
       ]
     },
