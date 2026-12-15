@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T15:17:55.198Z",
+  "updatedAt": "2026-12-15T15:18:28.159Z",
   "problems": [
     {
       "frontendId": "48",
@@ -283,7 +283,7 @@
           "filename": "3702-longest-subsequence-with-non-zero-bitwise-xor.cpp",
           "path": "LeetCode/3702-longest-subsequence-with-non-zero-bitwise-xor/3702-longest-subsequence-with-non-zero-bitwise-xor.cpp",
           "sha": "bf13c085526ffee924536a055db350315d374baa",
-          "lastSyncedAt": "2026-12-04T12:33:16.933Z"
+          "lastSyncedAt": "2026-12-15T15:18:28.159Z"
         }
       ]
     },
