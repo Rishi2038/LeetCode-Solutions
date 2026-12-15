@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T15:17:55.198Z",
+  "updatedAt": "2026-12-15T15:18:06.653Z",
   "problems": [
     {
       "frontendId": "48",
@@ -163,7 +163,7 @@
           "filename": "3622-check-divisibility-by-digit-sum-and-product.cpp",
           "path": "LeetCode/3622-check-divisibility-by-digit-sum-and-product/3622-check-divisibility-by-digit-sum-and-product.cpp",
           "sha": "b17a880eabfc6591d533edec63e79033c583cd6d",
-          "lastSyncedAt": "2026-12-04T12:32:50.722Z"
+          "lastSyncedAt": "2026-12-15T15:18:06.653Z"
         }
       ]
     }
