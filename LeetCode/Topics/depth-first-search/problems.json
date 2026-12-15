@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-04T12:32:22.662Z",
+  "updatedAt": "2026-12-15T15:17:42.386Z",
   "problems": [
     {
       "frontendId": "111",
@@ -23,7 +23,7 @@
           "filename": "0111-minimum-depth-of-binary-tree.cpp",
           "path": "LeetCode/0111-minimum-depth-of-binary-tree/0111-minimum-depth-of-binary-tree.cpp",
           "sha": "3e8416a14c561282325726216694a3fa0233e7f0",
-          "lastSyncedAt": "2026-12-04T12:32:22.662Z"
+          "lastSyncedAt": "2026-12-15T15:17:42.386Z"
         }
       ]
     }
