@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-15T15:17:31.821Z",
+  "updatedAt": "2026-12-15T15:18:11.672Z",
   "problems": [
     {
       "frontendId": "155",
@@ -23,7 +23,7 @@
           "filename": "0155-min-stack.cpp",
           "path": "LeetCode/0155-min-stack/0155-min-stack.cpp",
           "sha": "929e34835ec5c1a0fbbac2d736af77c838e58671",
-          "lastSyncedAt": "2026-12-04T12:32:56.268Z"
+          "lastSyncedAt": "2026-12-15T15:18:11.672Z"
         }
       ]
     },
