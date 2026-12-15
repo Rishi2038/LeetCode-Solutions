@@ -5,7 +5,7 @@
     "name": "Interactive",
     "tagId": "61059"
   },
-  "updatedAt": "2026-12-04T12:33:05.784Z",
+  "updatedAt": "2026-12-15T15:18:19.765Z",
   "problems": [
     {
       "frontendId": "278",
@@ -23,7 +23,7 @@
           "filename": "0278-first-bad-version.cpp",
           "path": "LeetCode/0278-first-bad-version/0278-first-bad-version.cpp",
           "sha": "c92d01d763f60466f96d9d498264425da80d567f",
-          "lastSyncedAt": "2026-12-04T12:33:05.784Z"
+          "lastSyncedAt": "2026-12-15T15:18:19.765Z"
         }
       ]
     }
