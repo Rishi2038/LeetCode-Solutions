@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-15T15:18:11.672Z",
+  "updatedAt": "2026-12-20T11:41:02.294Z",
   "problems": [
     {
       "frontendId": "155",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0155-min-stack/0155-min-stack.cpp",
           "sha": "929e34835ec5c1a0fbbac2d736af77c838e58671",
           "lastSyncedAt": "2026-12-15T15:18:11.672Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "225",
+      "title": "Implement Stack using Queues",
+      "slug": "implement-stack-using-queues",
+      "problemName": "0225-implement-stack-using-queues",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/implement-stack-using-queues/",
+      "folderPath": "LeetCode/0225-implement-stack-using-queues/",
+      "readmePath": "LeetCode/0225-implement-stack-using-queues/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0225-implement-stack-using-queues.cpp",
+          "path": "LeetCode/0225-implement-stack-using-queues/0225-implement-stack-using-queues.cpp",
+          "sha": "078771037bcd29273123d4c224d66cf2d3179bb7",
+          "lastSyncedAt": "2026-12-20T11:41:02.294Z"
         }
       ]
     },
