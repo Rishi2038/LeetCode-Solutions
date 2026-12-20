@@ -5,32 +5,35 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 4 | 3 | 1 | 0 |
+| 5 | 4 | 1 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 2 days | 3 |
+| 1 days | 2 days | 4 |
 
 | Date | Problems |
 | --- | ---: |
 | 2026-08-02 | 2 |
 | 2026-08-03 | 1 |
 | 2026-12-06 | 1 |
+| 2026-12-20 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 2 | 50% |
-| Bit Manipulation | 1 | 25% |
-| Dynamic Programming | 1 | 25% |
-| Game Theory | 1 | 25% |
-| Math | 1 | 25% |
-| Minimax | 1 | 25% |
-| String | 1 | 25% |
-| Zero-Sum Game | 1 | 25% |
+| Array | 2 | 40% |
+| Bit Manipulation | 1 | 20% |
+| Design | 1 | 20% |
+| Dynamic Programming | 1 | 20% |
+| Game Theory | 1 | 20% |
+| Math | 1 | 20% |
+| Minimax | 1 | 20% |
+| Queue | 1 | 20% |
+| Stack | 1 | 20% |
+| String | 1 | 20% |
 
 ## Topics
 
@@ -46,7 +49,7 @@ Contains topicwise list of solved problems.
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Counting](Topics/counting/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
-| [Design](Topics/design/) | 2 |
+| [Design](Topics/design/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 4 |
 | [Enumeration](Topics/enumeration/) | 1 |
@@ -63,11 +66,12 @@ Contains topicwise list of solved problems.
 | [Minimax](Topics/minimax-algorithm/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
+| [Queue](Topics/queue/) | 1 |
 | [Quickselect](Topics/quickselect/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
-| [Simulation](Topics/simulation/) | 1 |
+| [Simulation](Topics/simulation/) | 2 |
 | [Sorting](Topics/sorting/) | 3 |
-| [Stack](Topics/stack/) | 3 |
+| [Stack](Topics/stack/) | 4 |
 | [String](Topics/string/) | 10 |
 | [Tree](Topics/tree/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 4 |
