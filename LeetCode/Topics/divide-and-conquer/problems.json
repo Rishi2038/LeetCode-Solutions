@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-20T10:30:02.088Z",
+  "updatedAt": "2026-12-21T10:29:58.663Z",
   "problems": [
     {
       "frontendId": "108",
@@ -43,7 +43,7 @@
           "filename": "0347-top-k-frequent-elements.py",
           "path": "LeetCode/0347-top-k-frequent-elements/0347-top-k-frequent-elements.py",
           "sha": "5d13e54994e2a411d19554c79a10b14dccb9e2ae",
-          "lastSyncedAt": "2026-12-20T10:30:02.088Z"
+          "lastSyncedAt": "2026-12-21T10:29:58.663Z"
         }
       ]
     }
